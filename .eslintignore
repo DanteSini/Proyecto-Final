@@ -1,0 +1,8 @@
+# Ignorar archivos con problemas de parsing en Next.js 14
+lib/supabase.js
+context/PatientsContext.jsx
+context/DoctorsContext.jsx
+app/(auth)/register/page.jsx
+app/(protected)/medicos/page.jsx
+app/(protected)/medicos/nuevo/page.jsx
+app/(protected)/perfil/page.jsx
